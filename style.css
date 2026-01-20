@@ -1,0 +1,191 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    height: 100vh;
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("images/gym-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.hero-content span {
+    color: orange;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero-content button {
+    padding: 12px 25px;
+    background-color: orange;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* CONTENT SECTION */
+.content {
+    padding: 40px;
+}
+
+.content h2 {
+    margin-top: 30px;
+}
+
+/* FORM */
+form input {
+    padding: 8px;
+    margin: 5px;
+}
+
+form button {
+    padding: 8px 15px;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    text-align: center;
+  }
+
+  .hero {
+    padding: 60px 20px;
+    height: auto;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+    line-height: 1.2;
+  }
+
+  .hero h1 span {
+    display: block;
+  }
+
+  .hero p {
+    font-size: 16px;
+    margin-top: 15px;
+  }
+
+  .hero button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+
+  section {
+    padding: 40px 20px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  ul {
+    padding-left: 0;
+    list-style-position: inside;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+
+  form input,
+  form button {
+    width: 100%;
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  footer {
+    font-size: 14px;
+    padding: 20px;
+  }
+}
+/* =========================
+   WhatsApp Floating Button
+   ========================= */
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  color: white;
+  font-size: 28px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+
+.whatsapp-float:hover {
+  background-color: #1ebe5d;
+}
+/* =========================
+   Call Floating Button
+   ========================= */
+
+.call-float {
+  position: fixed;
+  bottom: 90px; /* above WhatsApp button */
+  right: 20px;
+  background-color: #0d6efd;
+  color: white;
+  font-size: 26px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+
+.call-float:hover {
+  background-color: #0b5ed7;
+}
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+}
+
+.logo {
+  width: 50px;
+  height: auto;
+}
